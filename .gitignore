@@ -1,0 +1,6 @@
+*.dll
+*.exe
+*.o
+old_dlls/
+libpng-config
+libpng16-config
